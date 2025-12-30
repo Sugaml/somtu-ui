@@ -43,6 +43,7 @@ export default function Login() {
       });
 
       if (response.user.role === "administrator") {
+        console.log("admin dashboard");
         setLocation("/admin-dashboard");
       } else if (response.user.role === "student") {
         setLocation("/student-dashboard");

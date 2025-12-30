@@ -50,7 +50,7 @@ export type Room = {
 // BUILDINGS PAGE
 // -----------------------------
 
-export function BuildingsPage() {
+export default function BuildingsPage() {
   const [buildings, setBuildings] = useState<Building[]>([])
   const [name, setName] = useState("")
   const [code, setCode] = useState("")

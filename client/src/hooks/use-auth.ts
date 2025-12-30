@@ -28,5 +28,6 @@ export const useAuth = () => {
     isAuthenticated: !!user,
     isStudent: user?.role === 'student',
     isLibrarian: user?.role === 'librarian',
+    isAdministrator: user?.role === 'administrator',
   };
 };
